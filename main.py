@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "You have missed this left turn four times, so I am leaving you here. Your instincts drive now."
+ENTRY = "You have missed this left turn four times, so I am clocking out here. Your instincts drive now."
 
 
 def main():
